@@ -1,4 +1,4 @@
-# rewire.it benchmarks
+# Rewire benchmarks
 
 > **MFASS correction, September 2026:** The archived `mfass-v1` baseline used a
 > sequence field reverse-complemented for 7,770 variants while keeping the
@@ -19,9 +19,13 @@ This is the public [rewire-bio/rewire-benchmarks](https://github.com/rewire-bio/
 
 | Repository | Responsibility |
 |---|---|
-| `rewire-benchmarks` (this repository) | Execute declared evaluations and preserve reproducible artifacts |
-| `rewire-bio/rewire-database` (private initially) | Review evidence, publish versioned records, and deploy the [benchmark database](https://benchmarks.rewire.it/) |
-| `rewire-bio/rewire.it` (private) | Write and publish [articles](https://rewire.it/blog/) and their illustrations |
+| `rewire-benchmarks` (this repository) | Execute declared evaluations (`rewirebench`) and preserve reproducible artifacts |
+| `rewire-bio/rewire-benchmark-data` | Canonical records, source archive, extraction pipeline and immutable releases (`serving/<id>`, `kg/<id>`, `extracted/<id>`) |
+| `rewire-bio/rewire-database` | Website, `/api/v1/`, hosted `/mcp/` server and contribution service at [benchmarks.rewirebio.io](https://benchmarks.rewirebio.io/) |
+| `rewire-bio/rewire.it` (private) | Write and publish [articles](https://rewirebio.io/blog/) and their illustrations |
+| `rewire-bio/rewirebio-site` (private) | Apex landing page and `rewirebio-router` Worker at [rewirebio.io](https://rewirebio.io/) |
+| `rewire-bio/rdf-kg-mcp` | Local read-only Oxigraph RDF knowledge-graph and drafting MCP server |
+| `rewire-bio/genomics-mcp` | Local genomic archive, file-region and reference data MCP server |
 
 Each repository has an independent build and deployment. Running an evaluation here does not publish a database result or deploy either website. Repository ownership has changed; existing commits, personal attribution and archived scientific artifacts remain intact.
 
